@@ -1,3 +1,8 @@
+
+
+
+<pre>
+<code>
  CREATE TABLE `base_dir` (
     `base_dir_id` INT NOT NULL auto_increment,
     `dir_name` varchar(30) NOT NULL,
@@ -8,9 +13,9 @@
     `env` char(3) NOT NULL,
     PRIMARY KEY (`base_dir_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+</code>
 
-
-
+<code>
  CREATE TABLE `dir_tree` (
    `tree_id` INT NOT NULL AUTO_INCREMENT,
    `base_dir_id` INT NOT NULL,
@@ -21,9 +26,9 @@
    PRIMARY KEY (`tree_id`),
    CONSTRAINT `base_tree__contents` FOREIGN KEY (`base_dir_id`) REFERENCES `base_dir` (`base_dir_id`) ON DELETE CASCADE
  ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+</code>
 
-
-
+<code>
  CREATE TABLE `contents` (
    `contents_id` INT NOT NULL AUTO_INCREMENT,
    `base_dir_id` INT NOT NULL,
@@ -35,9 +40,9 @@
    CONSTRAINT `base_dir__contents` FOREIGN KEY (`base_dir_id`) REFERENCES `base_dir` (`base_dir_id`) ON DELETE CASCADE,
    CONSTRAINT `dir_tree__contents` FOREIGN KEY (`tree_id`) REFERENCES `dir_tree` (`tree_id`) ON DELETE CASCADE
  ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+</code>
 
-
-
+<code>
 INSERT INTO base_dir (dir_name, dir_path, contents_depth, series_depth, dubbing_check_flag, env) VALUES
 ('drama2', '/volume2/drama2', 1,1,'N','prd' ),
 ('예능', '/volume2/예능', 1,1,'N','prd' ),
@@ -50,10 +55,14 @@ INSERT INTO base_dir (dir_name, dir_path, contents_depth, series_depth, dubbing_
 ('movie', '/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/movie', 2,1,'N','dev' ),
 ('documentary', '/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/documentary', 1,0,'N','dev' )
 ;
+</code>
 
-
-
+<code>
 INSERT INTO dir_tree (base_dir_id, dir_name, full_path) 
 SELECT base_dir_id, dir_name, dir_name
 FROM base_dir
 ;
+</code>
+
+
+</pre>
