@@ -2,11 +2,13 @@
 
 http://{host}:{port}/contents/{category_id}?sort={sort}&order={order}&page={page}&size={size}
 
+<pre>
 <code>
 category_id : 카테고리 번호
  
               0은 전체
 </code>
+</pre>
 
 sort
 modify-date : 컨텐츠 업데이트 시간
