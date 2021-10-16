@@ -1,6 +1,6 @@
 목록 조회
 
-http://{host}:{port}/contents/{category_id}?sort={sort}&order={order}&page={page}&size={size}
+http://{host}:{port}/contents/{category_id}?sort={sort}&order={order}&keyword={keyword}&page={page}&size={size}
 
 <pre>
 <code>
