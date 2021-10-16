@@ -2,7 +2,8 @@
 
 http://{host}:{port}/contents/{category_id}?sort={sort}&order={order}&page={page}&size={size}
 
-category_id : 카테고리 번호 
+category_id : 카테고리 번호
+ 
               0은 전체
 
 sort
