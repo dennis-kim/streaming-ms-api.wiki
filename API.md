@@ -8,15 +8,22 @@ category_id : 카테고리 번호
               0은 전체
 
 sort
-modify-date : 컨텐츠 업데이트 시간
+modify_date : 컨텐츠 업데이트 시간
+contents_name : 컨텐츠 명
+%default : modify_date
 
 order
-ASC : 오름차순
-DESC : 내림차순
+asc : 오름차순
+desc : 내림차순
+%default : desc
 
-page : 1부터 시작
+keyword : 검색어
+
+page : 페이지 시작 번호
+%1부터 시작
 
 size : 컨텐츠 개수
+%default : 10
 
 </code>
 </pre>
