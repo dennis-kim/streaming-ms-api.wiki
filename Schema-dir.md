@@ -31,6 +31,9 @@ CREATE TABLE `contents` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 </code>
 
+
+
+구축전 필요 사전 데이터
 <code>
 INSERT INTO base_dir (dir_name, dir_path, contents_depth, series_depth, dubbing_check_flag, env) VALUES
 ('드라마', '/volume2/drama', 1,1,'N','prd' ),
