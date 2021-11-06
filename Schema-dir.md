@@ -26,17 +26,17 @@ INSERT INTO `STREAMING_DB`.`base_dir`
 `dubbing_check_flag`,
 `env`)
 VALUES
-('드라마','/volume2/drama',1,1,'N''prd'),
-('예능','/volume2/예능',1,1,'N''prd'),
-('애니메이션','/volume1/animation',2,2,'N''prd'),
-('영화','/volume2/movie',2,1,'N''prd'),
-('다큐멘터리','/volume1/documentary',1,0,'N''prd'),
+('드라마','/volume2/drama',1,1,'N','prd'),
+('예능','/volume2/예능',1,1,'N','prd'),
+('애니메이션','/volume1/animation',2,2,'N','prd'),
+('영화','/volume2/movie',2,1,'N','prd'),
+('다큐멘터리','/volume1/documentary',1,0,'N','prd'),
 
-('드라마','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/drama',1,1,'N''dev'),
-('예능','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/예능',1,1,'N''dev'),
-('애니메이션','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/animation',2,2,'N''dev'),
-('영화','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/movie',2,1,'N''dev'),
-('다큐멘터리','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/documentary',1,0,'N''dev')
+('드라마','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/drama',1,1,'N','dev'),
+('예능','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/예능',1,1,'N','dev'),
+('애니메이션','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/animation',2,2,'N','dev'),
+('영화','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/movie',2,1,'N','dev'),
+('다큐멘터리','/Users/dennis/developer/workspace/streaming-ms-batch/sample_dir/documentary',1,0,'N','dev')
 ;
 </code>
 
